@@ -11,3 +11,4 @@ Currently, two official plugins are available:
 # RotaryIQ-
 # RotaryIQ-
 # RotaryIQ-
+# RotaryIQ-
